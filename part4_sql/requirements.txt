@@ -1,0 +1,2 @@
+- Python 3
+- SQLite (included through Python's sqlite3 module)
