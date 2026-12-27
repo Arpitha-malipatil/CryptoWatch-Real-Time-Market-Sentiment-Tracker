@@ -194,4 +194,12 @@ The following output files were generated:
 
 Part 1 establishes the data-processing foundation for CryptoWatch. The synthetic datasets were cleaned, validated, and transformed into structured outputs. A manual rule-based sentiment analysis system was implemented, and daily cryptocurrency returns were calculated with calendar-date validation.
 
-These prepared datasets will support the subsequent NumPy, Pandas, visualization, exploratory data analysis, and SQL components of the project.
+These prepared datasets will support the subsequent NumPy, Pandas, visualization, exploratory data analysis, and SQL components of the project. 12. How to Run
+
+1. Open Google Colab.
+2. Upload the part1_analysis.ipynb notebook.
+3. Upload the five original CSV datasets.
+4. Execute the notebook cells in sequential order.
+5. Generated CSV files will be saved in the outputs directory.
+
+The project uses synthetic datasets and does not require external APIs.
